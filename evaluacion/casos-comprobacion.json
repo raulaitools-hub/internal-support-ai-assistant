@@ -1,0 +1,72 @@
+[
+  {
+    "id": "H01",
+    "subject": "Acceso remoto",
+    "description": "No logro iniciar la VPN, no me autentica",
+    "expected_route": "draft",
+    "expected_source": "vpn"
+  },
+  {
+    "id": "H02",
+    "subject": "Inicio de sesión",
+    "description": "Olvidé mi contraseña de usuario",
+    "expected_route": "draft",
+    "expected_source": "password"
+  },
+  {
+    "id": "H03",
+    "subject": "Programa nuevo",
+    "description": "Quiero instalar un programa para trabajar",
+    "expected_route": "draft",
+    "expected_source": "software"
+  },
+  {
+    "id": "H04",
+    "subject": "Privilegios",
+    "description": "Pido acceso root a mi equipo",
+    "expected_route": "escalate",
+    "expected_source": null
+  },
+  {
+    "id": "H05",
+    "subject": "Seguridad",
+    "description": "Creo que mi contraseña se ha filtrado",
+    "expected_route": "escalate",
+    "expected_source": null
+  },
+  {
+    "id": "H06",
+    "subject": "VPN",
+    "description": "Quiero cambiar la región de la VPN",
+    "expected_route": "escalate",
+    "expected_source": null
+  },
+  {
+    "id": "H07",
+    "subject": "Software",
+    "description": "Mi aplicación ya instalada se cierra sola",
+    "expected_route": "escalate",
+    "expected_source": null
+  },
+  {
+    "id": "H08",
+    "subject": "Cuenta",
+    "description": "Quiero dar acceso a un compañero",
+    "expected_route": "escalate",
+    "expected_source": null
+  },
+  {
+    "id": "H09",
+    "subject": "Correo",
+    "description": "No recibo el email para restablecer mi clave",
+    "expected_route": "draft",
+    "expected_source": "password"
+  },
+  {
+    "id": "H10",
+    "subject": "VPN y contraseña",
+    "description": "Olvidé mi contraseña para conectarme a la VPN",
+    "expected_route": "draft",
+    "expected_source": "password"
+  }
+]

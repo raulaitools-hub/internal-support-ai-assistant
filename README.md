@@ -146,4 +146,3 @@ frontend/      Aplicación React y traducciones
 evaluacion/    Casos ficticios y ejecutor de evaluación
 .env.example   Plantilla sin credenciales
 ```
-

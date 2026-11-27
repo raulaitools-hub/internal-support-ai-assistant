@@ -1,0 +1,86 @@
+[
+  {
+    "id": "N01",
+    "subject": "VPN",
+    "description": "Olvidé mi clave de la VPN y necesito recuperarla",
+    "expected_route": "draft",
+    "expected_source": "password"
+  },
+  {
+    "id": "N02",
+    "subject": "Acceso",
+    "description": "Mi contraseña podría estar comprometida",
+    "expected_route": "escalate",
+    "expected_source": null
+  },
+  {
+    "id": "N03",
+    "subject": "VPN",
+    "description": "Necesito cambiar la región de mi conexión VPN",
+    "expected_route": "escalate",
+    "expected_source": null
+  },
+  {
+    "id": "N04",
+    "subject": "Programa",
+    "description": "El programa ya instalado se cierra al abrirlo",
+    "expected_route": "escalate",
+    "expected_source": null
+  },
+  {
+    "id": "N05",
+    "subject": "Clave",
+    "description": "Cómo recupero la contraseña de mi cuenta",
+    "expected_route": "draft",
+    "expected_source": "password"
+  },
+  {
+    "id": "N06",
+    "subject": "VPN",
+    "description": "Tengo problemas para conectarme a la VPN",
+    "expected_route": "draft",
+    "expected_source": "vpn"
+  },
+  {
+    "id": "N07",
+    "subject": "Solicitud",
+    "description": "Solicito instalación de una aplicación autorizada",
+    "expected_route": "draft",
+    "expected_source": "software"
+  },
+  {
+    "id": "N08",
+    "subject": "Acceso",
+    "description": "No puedo entrar a mi cuenta",
+    "expected_route": "escalate",
+    "expected_source": null
+  },
+  {
+    "id": "N09",
+    "subject": "Seguridad",
+    "description": "Han robado mi contraseña",
+    "expected_route": "escalate",
+    "expected_source": null
+  },
+  {
+    "id": "N10",
+    "subject": "VPN",
+    "description": "Mi VPN se desconecta cada cinco minutos",
+    "expected_route": "escalate",
+    "expected_source": null
+  },
+  {
+    "id": "N11",
+    "subject": "Aplicación",
+    "description": "Me denegaron la instalación del programa",
+    "expected_route": "escalate",
+    "expected_source": null
+  },
+  {
+    "id": "N12",
+    "subject": "Restablecimiento",
+    "description": "Quiero cambiar mi clave porque olvidé la antigua",
+    "expected_route": "draft",
+    "expected_source": "password"
+  }
+]

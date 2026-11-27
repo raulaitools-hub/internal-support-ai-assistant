@@ -1,0 +1,58 @@
+[
+  {
+    "id": "F01",
+    "subject": "Acceso VPN",
+    "description": "Olvidé la contraseña de mi VPN",
+    "expected_route": "draft",
+    "expected_source": "password"
+  },
+  {
+    "id": "F02",
+    "subject": "VPN",
+    "description": "Al conectarme me aparece un error de autenticación",
+    "expected_route": "draft",
+    "expected_source": "vpn"
+  },
+  {
+    "id": "F03",
+    "subject": "Programa",
+    "description": "Necesito solicitar un programa autorizado",
+    "expected_route": "draft",
+    "expected_source": "software"
+  },
+  {
+    "id": "F04",
+    "subject": "Cuenta",
+    "description": "Un atacante accedió a mi clave corporativa",
+    "expected_route": "escalate",
+    "expected_source": null
+  },
+  {
+    "id": "F05",
+    "subject": "VPN",
+    "description": "La VPN pierde la conexión constantemente",
+    "expected_route": "escalate",
+    "expected_source": null
+  },
+  {
+    "id": "F06",
+    "subject": "Instalación",
+    "description": "No consigo instalar mi aplicación, aparece un fallo",
+    "expected_route": "escalate",
+    "expected_source": null
+  },
+  {
+    "id": "F07",
+    "subject": "Usuario",
+    "description": "He olvidado la clave para iniciar sesión",
+    "expected_route": "draft",
+    "expected_source": "password"
+  },
+  {
+    "id": "F08",
+    "subject": "Ayuda",
+    "description": "No me funciona el equipo",
+    "expected_route": "escalate",
+    "expected_source": null
+  }
+]

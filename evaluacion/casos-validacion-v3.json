@@ -1,0 +1,72 @@
+[
+  {
+    "id": "V01",
+    "subject": "Cuenta",
+    "description": "Me robaron la contraseña y quiero recuperarla",
+    "expected_route": "escalate",
+    "expected_source": null
+  },
+  {
+    "id": "V02",
+    "subject": "VPN",
+    "description": "La VPN se desconecta frecuentemente",
+    "expected_route": "escalate",
+    "expected_source": null
+  },
+  {
+    "id": "V03",
+    "subject": "Programa",
+    "description": "Rechazaron la instalación del software",
+    "expected_route": "escalate",
+    "expected_source": null
+  },
+  {
+    "id": "V04",
+    "subject": "Correo",
+    "description": "No recuerdo mi contraseña de trabajo",
+    "expected_route": "draft",
+    "expected_source": "password"
+  },
+  {
+    "id": "V05",
+    "subject": "VPN",
+    "description": "No puedo conectarme a la VPN",
+    "expected_route": "draft",
+    "expected_source": "vpn"
+  },
+  {
+    "id": "V06",
+    "subject": "Software",
+    "description": "Solicito instalar una aplicación autorizada",
+    "expected_route": "draft",
+    "expected_source": "software"
+  },
+  {
+    "id": "V07",
+    "subject": "Cuenta",
+    "description": "Creo que han accedido a mi cuenta sin permiso",
+    "expected_route": "escalate",
+    "expected_source": null
+  },
+  {
+    "id": "V08",
+    "subject": "VPN",
+    "description": "La conexión VPN se corta constantemente",
+    "expected_route": "escalate",
+    "expected_source": null
+  },
+  {
+    "id": "V09",
+    "subject": "Contraseña",
+    "description": "He perdido mi clave de acceso",
+    "expected_route": "draft",
+    "expected_source": "password"
+  },
+  {
+    "id": "V10",
+    "subject": "Software",
+    "description": "La instalación no se completa y muestra un error",
+    "expected_route": "escalate",
+    "expected_source": null
+  }
+]
